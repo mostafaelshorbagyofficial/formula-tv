@@ -1,11 +1,11 @@
 /* ==========================================================================
    THE FORMULA | التركيبة — Updated Creative & Editorial Direction (AR / EN)
-   ProMedia → Al Araby Television (Youth & Digital-First Medical Discovery)
+   ProMedia → Al Araby Television — Digital (Youth & Digital-First Medical Discovery)
    ========================================================================== */
 
 window.FORMULA_DATA = {
   sectionsMeta: [
-    { id: "sec-00", num: "00", ar: "الافتتاحية — التلفزيون العربي", en: "Opening — Al Araby Television" },
+    { id: "sec-00", num: "00", ar: "الافتتاحية — التلفزيون العربي ديجيتال", en: "Opening — Al Araby Digital" },
     { id: "sec-01", num: "01", ar: "تطوير هوية البرنامج", en: "Program Identity Evolution" },
     { id: "sec-02", num: "02", ar: "التوجه التحريري — ٥ مسارات", en: "Editorial Direction — 5 Tracks" },
     { id: "sec-03", num: "03", ar: "شخصية مقدّم البرنامج", en: "The Presenter" },
@@ -19,7 +19,7 @@ window.FORMULA_DATA = {
     { id: "sec-11", num: "11", ar: "المسؤولية التحريرية والطبية", en: "Medical & Editorial Standards" },
     { id: "sec-12", num: "12", ar: "عن برو ميديا وهوية البرومو", en: "About ProMedia & Promo" },
     { id: "sec-13", num: "13", ar: "لماذا التركيبة؟", en: "Why THE FORMULA?" },
-    { id: "sec-14", num: "14", ar: "لماذا التلفزيون العربي؟", en: "Why Al Araby Television?" },
+    { id: "sec-14", num: "14", ar: "لماذا التلفزيون العربي — ديجيتال؟", en: "Why Al Araby Digital?" },
     { id: "sec-15", num: "15", ar: "كلمة برو ميديا الختامية", en: "ProMedia Closing Statement" },
     { id: "sec-16", num: "16", ar: "الختام السينمائي", en: "Final Cinematic Closing" }
   ],
@@ -589,10 +589,10 @@ window.FORMULA_DATA = {
 
   ui: {
     ar: {
-      pageTitle: "التركيبة | THE FORMULA — مقترح مقدم إلى التلفزيون العربي | ProMedia",
+      pageTitle: "التركيبة | THE FORMULA — مقترح مقدم إلى التلفزيون العربي — ديجيتال | ProMedia",
       skipToContent: "تجاوز إلى المحتوى الرئيسي",
-      navTitle: "التركيبة | التلفزيون العربي",
-      navSubtitle: "مقترح رسمي مقدم من برو ميديا إلى التلفزيون العربي",
+      navTitle: "التركيبة | التلفزيون العربي ديجيتال",
+      navSubtitle: "مقترح رقمي طبي أصلي مقدم من برو ميديا",
       prevBtn: "السابق",
       nextBtn: "التالي",
       fullscreenLabel: "ملء الشاشة",
@@ -602,16 +602,16 @@ window.FORMULA_DATA = {
       langSwitchAria: "التبديل إلى اللغة الإنجليزية",
       zoomHint: "تكبير التصور البصري",
 
-      // Section 00 (Outside Title -> Al Araby Television + Youth Audience)
+      // Section 00 (Outside Title -> Al Araby Television Digital + Youth Audience)
       s00RouteFrom: "برو ميديا للإنتاج والتسويق",
-      s00RouteTo: "التلفزيون العربي",
-      s00Eyebrow: "مقترح رسمي مقدم إلى التلفزيون العربي • موجه لجمهور الشباب العربي",
+      s00RouteTo: "التلفزيون العربي — ديجيتال",
+      s00Eyebrow: "مقترح رسمي مقدم إلى التلفزيون العربي — ديجيتال • موجه لجمهور الشباب العربي",
       s00Title: "التركيبة",
       s00DualTitle: "THE FORMULA",
       s00Tagline: "كل حاجة وراها حكاية… وكل حكاية ليها تركيبة.",
       s00StartBtn: "ابدأ العرض التفاعلي",
       s00ExploreLabBtn: "شاهد الديكور الرقمي الطبي",
-      s00Disclaimer: "التوجه التحريري والبصري المحدّث • مقترح أصلي مقدم من برو ميديا للنظر من قِبل إدارة التلفزيون العربي.",
+      s00Disclaimer: "التوجه التحريري والبصري المحدّث • مقترح أصلي مقدم من برو ميديا للنظر من قِبل إدارة التلفزيون العربي — ديجيتال.",
 
       // Section 01: تطوير هوية البرنامج
       s01Kicker: "٠١ | تطوير هوية البرنامج",
@@ -620,7 +620,7 @@ window.FORMULA_DATA = {
       s01Pillars: [
         { num: "٠١", title: "محور طبي وعلمي أصيل", body: "إعطاء الأولوية للموضوعات الطبية والصحية في اختيار حلقات الموسم، بعمق موثق ولغة سهلة قريبة من الشباب." },
         { num: "٠٢", title: "مداخل يومية قريبة من الناس", body: "الجمع بين الطب والصحة والتغذية والمنتجات والعادات اليومية والسلوك الإنساني لتبدأ كل حكاية من سؤال يعيشه المشاهد." },
-        { num: "٠٣", title: "سرد رقمي سريع وبصري", body: "تحويل القصة والديكور إلى تجربة Digital Storytelling عصرية تناسب شاشة التلفزيون العربي والمنصات الاجتماعية." },
+        { num: "٠٣", title: "سرد رقمي سريع وبصري", body: "تحويل القصة والديكور إلى تجربة Digital Storytelling عصرية تناسب شاشات التلفزيون العربي — ديجيتال والمنصات الاجتماعية." },
         { num: "٠٤", title: "الترفيه كأسلوب للمعرفة", body: "كسر جمود البرامج الطبية التقليدية بروح الاكتشاف والمفاجأة وخفة الظل دون التفريط في الدقة العلمية." }
       ],
       s01CardTitle: "المعادلة التحريرية للبرنامج",
@@ -742,7 +742,7 @@ window.FORMULA_DATA = {
       // Section 10: الامتداد الرقمي
       s10Kicker: "١٠ | الامتداد الرقمي",
       s10Title: "جزء أساسي من هوية البرنامج… وليس مجرد إعادة نشر للمقاطع",
-      s10Lead: "صُمم «التركيبة» ليكون منظومة رقمية متكاملة على منصات التلفزيون العربي عبر ستة مسارات محتوى مخصصة.",
+      s10Lead: "صُمم «التركيبة» ليكون منظومة رقمية متكاملة على منصات التلفزيون العربي — ديجيتال عبر ستة مسارات محتوى مخصصة.",
       s10VisualCaption: "تصور مرئي للامتداد الرقمي — محتوى طبي رأسي مخصص لـ Reels وShorts وTikTok",
       s10Cards: [
         { title: "مقاطع طبية قصيرة مستقلة", body: "محتوى طبي مكثف يُصوّر ويُصمّم خصيصاً للانتشار السريع على المنصات الرقمية." },
@@ -774,7 +774,7 @@ window.FORMULA_DATA = {
         { title: "ابتكار الفورمات والهوية البصرية", body: "تحويل الأفكار المعرفية والطبية إلى عوالم بصرية متكاملة ذات بصمة فورية تميزها في فضاء الديجيتال المزدحم." },
         { title: "البرومو التشويقي والهوية الرقمية لـ «التركيبة»", body: "إعداد برومو بصري خاطف يبرز د. أحمد الشافعي داخل معمل التركيبة الرقمي الطبي، مع لقطات 3D سريعة لفقرة «داخل الجسم» وسؤال مشوّق يشد جمهور الشباب في أقل من ٤٥ ثانية." },
         { title: "سرد رقمي عابر للمنصات", body: "بناء منظومة محتوى متكاملة تبدأ من الحلقة الرئيسية وتعيش عبر Reels وShorts وTikTok بتناغم تحريري وبصري كامل." },
-        { title: "التزام بالجودة والمصداقية", body: "الجمع بين الإبداع البصري الرفيع والانضباط التحريري لتقديم محتوى يليق بشاشة ومنصات التلفزيون العربي." }
+        { title: "التزام بالجودة والمصداقية", body: "الجمع بين الإبداع البصري الرفيع والانضباط التحريري لتقديم محتوى يليق بشاشة ومنصات التلفزيون العربي — ديجيتال." }
       ],
 
       // Section 13: لماذا التركيبة؟
@@ -787,42 +787,42 @@ window.FORMULA_DATA = {
         { title: "مقدم صاحب حضور رقمي مثبت", body: "د. أحمد الشافعي يجمع بين الخلفية الصيدلانية الموثوقة والأسلوب القريب المحبوب لدى الملايين رقمياً." }
       ],
 
-      // Section 14: لماذا التلفزيون العربي؟
-      s14Kicker: "١٤ | لماذا التلفزيون العربي؟",
-      s14Title: "شراكة طبيعية مع شاشة عربية رائدة في مخاطبة العقل الشاب",
-      s14Lead: "يتكامل «التركيبة» في نسخته الطبية والعصرية مع رؤية التلفزيون العربي في تقديم محتوى معرفي رفيع المستوى.",
+      // Section 14: لماذا التلفزيون العربي — ديجيتال؟
+      s14Kicker: "١٤ | لماذا التلفزيون العربي — ديجيتال؟",
+      s14Title: "شراكة طبيعية مع منصة عربية رائدة في مخاطبة العقل الشاب",
+      s14Lead: "يتكامل «التركيبة» في نسخته الرقمية الطبية مع رؤية التلفزيون العربي — ديجيتال في تقديم محتوى معرفي معاصر رفيع المستوى.",
       s14Cards: [
-        { title: "توافق تام مع جمهور الشباب والعائلة", body: "محتوى مصمم للشاشة الكبرى ومنصات يوتيوب وReels وShorts وTikTok في آنٍ واحد." },
-        { title: "رصانة معرفية بهوية عصرية", body: "يمزج بين المصداقية التحريرية التي يشتهر بها التلفزيون العربي وبين الجاذبية البصرية المطلوبة اليوم." },
-        { title: "قوة انتشار مضاعفة", body: "تقاطع جمهور شاشة ومنصات التلفزيون العربي مع القاعدة الرقمية الواسعة للمقدم يضاعف فرص التفاعل والوصول." }
+        { title: "توافق تام مع جمهور الديجيتال الشاب", body: "محتوى مصمم خصيصاً لإيقاع المشاهدة الرقمية وتفاعل جيل الشباب العربي على يوتيوب والمنصات الرأسية." },
+        { title: "رصانة معرفية بهوية عصرية", body: "يمزج بين المصداقية التحريرية التي يشتهر بها التلفزيون العربي وبين الجاذبية البصرية المطلوبة رقمياً." },
+        { title: "قوة انتشار مضاعفة", body: "تقاطع جمهور منصات التلفزيون العربي — ديجيتال مع القاعدة الرقمية الواسعة للمقدم يضاعف فرص التفاعل والوصول." }
       ],
 
       // Section 15: كلمة برو ميديا الختامية
       s15Kicker: "١٥ | كلمة برو ميديا الختامية",
-      s15Title: "التزامنا نحو تجربة معرفية طبية تليق بجمهور التلفزيون العربي",
-      s15Badge: "مقترح رسمي مقدم إلى التلفزيون العربي",
+      s15Title: "التزامنا نحو تجربة رقمية طبية تليق بجمهور التلفزيون العربي — ديجيتال",
+      s15Badge: "مقترح رسمي مقدم إلى التلفزيون العربي — ديجيتال",
       s15Paragraphs: [
-        "نضع في برو ميديا بين أيدي إدارة التلفزيون العربي النسخة المحدّثة من مقترح برنامج «التركيبة | THE FORMULA»، بعد تطوير توجهه التحريري والبصري ليضع الطب والعلم في قلب الحكاية، بأسلوب Digital Storytelling يخاطب جمهور الشباب العربي بلغته وإيقاعه.",
+        "نضع في برو ميديا بين أيدي إدارة التلفزيون العربي — ديجيتال النسخة المحدّثة من مقترح برنامج «التركيبة | THE FORMULA»، بعد تطوير توجهه التحريري والبصري ليضع الطب والعلم في قلب الحكاية، بأسلوب Digital Storytelling يخاطب جمهور الشباب العربي بلغته وإيقاعه.",
         "لقد حرصنا في هذا العرض التفاعلي على أن تحكي كل صورة وكل لوحة بصرية رؤية البرنامج كاملة: من الديكور الرقمي الطبي الحديث، إلى الفقرات الخمس المطوّرة («فكّ التركيبة»، «الحقيقة الطبية»، «داخل الجسم»، «الحكاية أكبر من كده»، «الحكم النهائي»)، مروراً بخريطة الموسم الأول ذات الغلبة الطبية والصحية ومنظومة الامتداد الرقمي.",
-        "يسعدنا في برو ميديا الاجتماع بفريقكم الكريم لمناقشة خطوات التطوير والبرومو والحلقة التجريبية، وتطويع المشروع بأفضل صورة تخدم استراتيجية التلفزيون العربي."
+        "يسعدنا في برو ميديا الاجتماع بفريقكم الكريم لمناقشة خطوات التطوير والبرومو والحلقة التجريبية، وتطويع المشروع بأفضل صورة تخدم استراتيجية التلفزيون العربي — ديجيتال."
       ],
       s15SigTitle: "برو ميديا للإنتاج الإعلامي والتسويق (ProMedia)",
-      s15SigSub: "مقترح أصلي مقدم للنظر من قِبل إدارة التلفزيون العربي",
+      s15SigSub: "مقترح أصلي مقدم للنظر من قِبل إدارة التلفزيون العربي — ديجيتال",
 
       // Section 16: الختام السينمائي
       s16Title: "التركيبة",
       s16Sub: "THE FORMULA",
       s16Tagline: "كل حاجة وراها حكاية… وكل حكاية ليها تركيبة.",
-      s16Note: "مقترح برنامج معرفي طبي أصلي من إعداد برو ميديا — مقدم للدراسة والنظر من قِبل التلفزيون العربي. هذا المقترح لا يمثل إعلاناً عن اعتماد نهائي.",
+      s16Note: "مقترح رقمي معرفي طبي أصلي من إعداد برو ميديا — مقدم للدراسة والنظر من قِبل التلفزيون العربي — ديجيتال. هذا المقترح لا يمثل إعلاناً عن اعتماد نهائي.",
       s16BackTop: "العودة إلى الافتتاحية",
-      s16Footer: "برو ميديا للإنتاج الإعلامي والتسويق • مقترح «التركيبة | THE FORMULA» إلى التلفزيون العربي"
+      s16Footer: "برو ميديا للإنتاج الإعلامي والتسويق • مقترح «التركيبة | THE FORMULA» إلى التلفزيون العربي — ديجيتال"
     },
 
     en: {
-      pageTitle: "THE FORMULA | التركيبة — Proposal to Al Araby Television | ProMedia",
+      pageTitle: "THE FORMULA | التركيبة — Proposal to Al Araby Television — Digital | ProMedia",
       skipToContent: "Skip to main content",
-      navTitle: "THE FORMULA | Al Araby TV",
-      navSubtitle: "Official Proposal to Al Araby Television by ProMedia",
+      navTitle: "THE FORMULA | Al Araby Digital",
+      navSubtitle: "Original Medical-Digital Proposal by ProMedia",
       prevBtn: "Prev",
       nextBtn: "Next",
       fullscreenLabel: "Fullscreen",
@@ -834,14 +834,14 @@ window.FORMULA_DATA = {
 
       // Section 00
       s00RouteFrom: "ProMedia Production & Marketing",
-      s00RouteTo: "Al Araby Television",
-      s00Eyebrow: "Official Proposal to Al Araby Television • Built for Arab Youth",
+      s00RouteTo: "Al Araby Television — Digital",
+      s00Eyebrow: "Official Proposal to Al Araby Television — Digital • Built for Arab Youth",
       s00Title: "THE FORMULA",
       s00DualTitle: "التركيبة",
       s00Tagline: "Behind every everyday object is a story… and behind every story is a formula.",
       s00StartBtn: "Start Interactive Pitch",
       s00ExploreLabBtn: "Explore Digital Medical Lab",
-      s00Disclaimer: "Updated Creative & Editorial Direction • Original proposal submitted by ProMedia for consideration by Al Araby Television.",
+      s00Disclaimer: "Updated Creative & Editorial Direction • Original proposal submitted by ProMedia for consideration by Al Araby Television — Digital.",
 
       // Section 01
       s01Kicker: "01 | Program Identity Evolution",
@@ -850,7 +850,7 @@ window.FORMULA_DATA = {
       s01Pillars: [
         { num: "01", title: "Medical & Scientific Core", body: "Prioritizing health, medical science, and human biology across the season with verified depth and accessible clarity." },
         { num: "02", title: "Everyday Entry Points", body: "Uniting medicine, wellness, nutrition, products, daily habits, and human behavior so every story starts close to real life." },
-        { num: "03", title: "Digital Storytelling Craft", body: "Re-imagining the narrative rhythm and studio design for modern audiences across Al Araby Television and its digital platforms." },
+        { num: "03", title: "Digital Storytelling Craft", body: "Re-imagining the narrative rhythm and studio design for modern digital audiences across Al Araby Television — Digital." },
         { num: "04", title: "Entertainment as Knowledge", body: "Replacing stiff medical lectures with curiosity, surprise, humor, and visual delight." }
       ],
       s01CardTitle: "The Editorial Equation",
@@ -972,7 +972,7 @@ window.FORMULA_DATA = {
       // Section 10
       s10Kicker: "10 | Digital Extension",
       s10Title: "A Core Pillar of the Show's Identity—Not Merely Recycled Clips",
-      s10Lead: "Designed from the ground up as a six-track digital content ecosystem for Al Araby Television.",
+      s10Lead: "Designed from the ground up as a six-track digital content ecosystem for Al Araby Television — Digital.",
       s10VisualCaption: "Digital Extension Visual Concept — Native vertical medical storytelling for Reels, Shorts & TikTok",
       s10Cards: [
         { title: "Standalone Short Medical Clips", body: "Original short-form medical stories conceived specifically for high-velocity digital reach." },
@@ -1004,7 +1004,7 @@ window.FORMULA_DATA = {
         { title: "Original Format & Visual World-Building", body: "Turning complex medical and cultural topics into unmistakable visual universes built to stand out on digital feeds." },
         { title: "THE FORMULA Signature Promo Concept", body: "A high-energy 45-second visual promo introducing Dr. Ahmed El Shafei inside the Digital Medical Lab, intercut with 3D 'Inside The Body' graphics and a gripping youth hook." },
         { title: "Cross-Platform Digital Architecture", body: "Crafting unified storytelling systems spanning flagship episodes, Reels, Shorts, and TikTok with cohesive art direction." },
-        { title: "Editorial & Visual Excellence", body: "Balancing cinematic craft with disciplined verification to meet the standards of Al Araby Television." }
+        { title: "Editorial & Visual Excellence", body: "Balancing cinematic craft with disciplined verification to meet the standards of Al Araby Television — Digital." }
       ],
 
       // Section 13
@@ -1018,34 +1018,34 @@ window.FORMULA_DATA = {
       ],
 
       // Section 14
-      s14Kicker: "14 | Why Al Araby Television?",
-      s14Title: "A Natural Fit for a Leading Arabic Television Network",
-      s14Lead: "THE FORMULA aligns directly with Al Araby Television's ambition to deliver intelligent, visually elevated content to Arab youth and households.",
+      s14Kicker: "14 | Why Al Araby Television — Digital?",
+      s14Title: "A Natural Fit for a Leading Arabic Digital Network",
+      s14Lead: "THE FORMULA aligns directly with Al Araby Television — Digital's ambition to deliver intelligent, visually elevated content to Arab youth.",
       s14Cards: [
-        { title: "Direct Alignment with Youth & Broadcast Viewers", body: "Engineered for primetime television alongside YouTube, Reels, Shorts, and TikTok without sacrificing depth or credibility." },
-        { title: "Editorial Prestige Meets Modern Pacing", body: "Marrying Al Araby Television's trusted editorial standards with the visual dynamism modern audiences expect." },
-        { title: "Amplified Organic Reach", body: "Uniting Al Araby Television's broadcast and digital reach with the host's established social following." }
+        { title: "Direct Alignment with Youth Digital Viewers", body: "Engineered for YouTube, Reels, Shorts, and TikTok habits without sacrificing depth or credibility." },
+        { title: "Editorial Prestige Meets Modern Pacing", body: "Marrying Al Araby's trusted editorial standards with the visual dynamism digital audiences expect." },
+        { title: "Amplified Organic Reach", body: "Uniting Al Araby Digital's distribution power with the host's established social following." }
       ],
 
       // Section 15
       s15Kicker: "15 | ProMedia Closing Statement",
-      s15Title: "Our Commitment to a Landmark Medical-Discovery Franchise",
-      s15Badge: "Submitted to Al Araby Television",
+      s15Title: "Our Commitment to a Landmark Medical-Digital Franchise",
+      s15Badge: "Submitted to Al Araby Television — Digital",
       s15Paragraphs: [
-        "ProMedia is proud to present this updated creative and editorial vision of THE FORMULA | التركيبة to Al Araby Television—placing medical and scientific discovery at the heart of a fast, visually captivating Digital Storytelling experience built for Arab youth.",
+        "ProMedia is proud to present this updated creative and editorial vision of THE FORMULA | التركيبة to Al Araby Television — Digital—placing medical and scientific discovery at the heart of a fast, visually captivating Digital Storytelling experience built for Arab youth.",
         "Every visual board in this interactive presentation was crafted to let your team see the show immediately: from our sleek Digital Medical Lab and five evolved segments ('Decode The Formula', 'The Medical Truth', 'Inside The Body', 'Bigger Than That', 'The Final Verdict') to a medically led 12-episode Season One and six-pillar Digital Extension.",
-        "We look forward to meeting with Al Araby Television's leadership to discuss promo production, pilot development, and tailoring this franchise to your network strategy."
+        "We look forward to meeting with Al Araby Television — Digital's leadership to discuss promo production, pilot development, and tailoring this franchise to your platform strategy."
       ],
       s15SigTitle: "ProMedia — Media Production & Marketing",
-      s15SigSub: "Original Proposal Submitted for Consideration by Al Araby Television",
+      s15SigSub: "Original Proposal Submitted for Consideration by Al Araby Television — Digital",
 
       // Section 16
       s16Title: "THE FORMULA",
       s16Sub: "التركيبة",
       s16Tagline: "Behind every everyday object is a story… and behind every story is a formula.",
-      s16Note: "An original medical-discovery program proposal by ProMedia submitted for consideration by Al Araby Television. This presentation does not imply network approval or commission.",
+      s16Note: "An original medical-digital program proposal by ProMedia submitted for consideration by Al Araby Television — Digital. This presentation does not imply network approval or commission.",
       s16BackTop: "Back to Opening",
-      s16Footer: "ProMedia Media Production & Marketing • THE FORMULA | Proposal to Al Araby Television"
+      s16Footer: "ProMedia Media Production & Marketing • THE FORMULA | Proposal to Al Araby Television — Digital"
     }
   }
 };
